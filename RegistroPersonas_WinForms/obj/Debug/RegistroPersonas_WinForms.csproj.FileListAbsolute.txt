@@ -1,0 +1,11 @@
+C:\Users\braya\source\repos\RegistroPersonas_WinForms\RegistroPersonas_WinForms\obj\Debug\RegistroPersonas_WinForms.csproj.AssemblyReference.cache
+C:\Users\braya\source\repos\RegistroPersonas_WinForms\RegistroPersonas_WinForms\obj\Debug\RegistroPersonas_WinForms.Form1.resources
+C:\Users\braya\source\repos\RegistroPersonas_WinForms\RegistroPersonas_WinForms\obj\Debug\RegistroPersonas_WinForms.Properties.Resources.resources
+C:\Users\braya\source\repos\RegistroPersonas_WinForms\RegistroPersonas_WinForms\obj\Debug\RegistroPersonas_WinForms.csproj.GenerateResource.cache
+C:\Users\braya\source\repos\RegistroPersonas_WinForms\RegistroPersonas_WinForms\obj\Debug\RegistroPersonas_WinForms.csproj.CoreCompileInputs.cache
+C:\Users\braya\source\repos\RegistroPersonas_WinForms\RegistroPersonas_WinForms\bin\Debug\RegistroPersonas_WinForms.exe.config
+C:\Users\braya\source\repos\RegistroPersonas_WinForms\RegistroPersonas_WinForms\bin\Debug\RegistroPersonas_WinForms.exe
+C:\Users\braya\source\repos\RegistroPersonas_WinForms\RegistroPersonas_WinForms\bin\Debug\RegistroPersonas_WinForms.pdb
+C:\Users\braya\source\repos\RegistroPersonas_WinForms\RegistroPersonas_WinForms\obj\Debug\RegistroPersonas_WinForms.exe
+C:\Users\braya\source\repos\RegistroPersonas_WinForms\RegistroPersonas_WinForms\obj\Debug\RegistroPersonas_WinForms.pdb
+C:\Users\braya\source\repos\RegistroPersonas_WinForms\RegistroPersonas_WinForms\obj\Debug\RegistroPersonas_WinForms.exe.config
